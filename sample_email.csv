@@ -1,0 +1,11 @@
+id,expected,subject,sender,has_attachment
+1,Safe,Team meeting tomorrow,ada@company.com,No
+2,Safe,Your order has shipped,orders@shop.com,No
+3,Safe,Class notes,john@university.edu,Yes
+4,Safe,Newsletter - Tech Tips,news@tech.com,No
+5,Safe,Lunch on Friday?,mary@gmail.com,No
+6,Suspicious,URGENT: Your account will be closed!,support@paypa1.com,No
+7,Suspicious,You won $10000!,winner@lottery-free.com,No
+8,Suspicious,Invoice attached - Pay now,billing@amaz0n-support.com,Yes
+9,Suspicious,Password reset required,security@g00gle.com,No
+10,Suspicious,Verify your bank account,bank@secure-bank-verify.net,No
